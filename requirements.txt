@@ -1,0 +1,6 @@
+pageindex
+groq
+langchain-groq
+langchain-community
+langchain-core
+python-dotenv
